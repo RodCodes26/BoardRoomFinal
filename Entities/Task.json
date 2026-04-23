@@ -1,0 +1,59 @@
+{
+    "name": "Task",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "Task title"
+      },
+      "description": {
+        "type": "string",
+        "description": "Task description"
+      },
+      "assigned_to": {
+        "type": "string",
+        "description": "Email of assigned member"
+      },
+      "due_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Task due date"
+      },
+      "priority": {
+        "type": "string",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "default": "medium",
+        "description": "Task priority"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "todo",
+          "in_progress",
+          "completed"
+        ],
+        "default": "todo",
+        "description": "Task status"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "event_planning",
+          "marketing",
+          "finance",
+          "admin",
+          "other"
+        ],
+        "default": "other",
+        "description": "Task category"
+      }
+    },
+    "required": [
+      "title",
+      "assigned_to"
+    ]
+  }

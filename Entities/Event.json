@@ -1,0 +1,57 @@
+{
+    "name": "Event",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "Event name"
+      },
+      "description": {
+        "type": "string",
+        "description": "Event description"
+      },
+      "date": {
+        "type": "string",
+        "format": "date",
+        "description": "Event date"
+      },
+      "start_time": {
+        "type": "string",
+        "description": "Event start time"
+      },
+      "end_time": {
+        "type": "string",
+        "description": "Event end time"
+      },
+      "location": {
+        "type": "string",
+        "description": "Event location"
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "meeting",
+          "social",
+          "fundraiser",
+          "workshop",
+          "other"
+        ],
+        "default": "meeting",
+        "description": "Type of event"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "upcoming",
+          "completed",
+          "cancelled"
+        ],
+        "default": "upcoming",
+        "description": "Event status"
+      }
+    },
+    "required": [
+      "title",
+      "date"
+    ]
+  }

@@ -1,0 +1,36 @@
+{
+    "name": "Attendance",
+    "type": "object",
+    "properties": {
+      "event_id": {
+        "type": "string",
+        "description": "ID of the event"
+      },
+      "member_name": {
+        "type": "string",
+        "description": "Name of the attendee"
+      },
+      "member_email": {
+        "type": "string",
+        "description": "Email of the attendee"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "present",
+          "absent",
+          "excused"
+        ],
+        "default": "present",
+        "description": "Attendance status"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Additional notes"
+      }
+    },
+    "required": [
+      "event_id",
+      "member_name"
+    ]
+  }

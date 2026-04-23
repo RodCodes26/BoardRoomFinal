@@ -1,0 +1,56 @@
+{
+    "name": "Expense",
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "description": "Expense description"
+      },
+      "amount": {
+        "type": "number",
+        "description": "Expense amount"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "event",
+          "supplies",
+          "marketing",
+          "food",
+          "travel",
+          "equipment",
+          "other"
+        ],
+        "default": "other",
+        "description": "Expense category"
+      },
+      "date": {
+        "type": "string",
+        "format": "date",
+        "description": "Expense date"
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "expense",
+          "income"
+        ],
+        "default": "expense",
+        "description": "Transaction type"
+      },
+      "receipt_url": {
+        "type": "string",
+        "description": "URL to receipt/invoice"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Additional notes"
+      }
+    },
+    "required": [
+      "description",
+      "amount",
+      "date",
+      "category"
+    ]
+  }
